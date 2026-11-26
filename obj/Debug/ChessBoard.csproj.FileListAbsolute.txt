@@ -1,0 +1,10 @@
+C:\Mihail Krustev 12a\ChessBoard\bin\Debug\ChessBoard.exe.config
+C:\Mihail Krustev 12a\ChessBoard\bin\Debug\ChessBoard.exe
+C:\Mihail Krustev 12a\ChessBoard\bin\Debug\ChessBoard.pdb
+C:\Mihail Krustev 12a\ChessBoard\obj\Debug\ChessBoard.csproj.AssemblyReference.cache
+C:\Mihail Krustev 12a\ChessBoard\obj\Debug\ChessBoard.Form1.resources
+C:\Mihail Krustev 12a\ChessBoard\obj\Debug\ChessBoard.Properties.Resources.resources
+C:\Mihail Krustev 12a\ChessBoard\obj\Debug\ChessBoard.csproj.GenerateResource.cache
+C:\Mihail Krustev 12a\ChessBoard\obj\Debug\ChessBoard.csproj.CoreCompileInputs.cache
+C:\Mihail Krustev 12a\ChessBoard\obj\Debug\ChessBoard.exe
+C:\Mihail Krustev 12a\ChessBoard\obj\Debug\ChessBoard.pdb
