@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Mihail Krustev 12a\\ChessBoard\\",
+  "WorkspaceRootPath": "D:\\ChessBoard\\ChessBoard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8E4F2525-2CC7-4F89-B9AA-77F785E14481}|ChessBoard.csproj|c:\\mihail krustev 12a\\chessboard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{8E4F2525-2CC7-4F89-B9AA-77F785E14481}|ChessBoard.csproj|d:\\chessboard\\chessboard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{8E4F2525-2CC7-4F89-B9AA-77F785E14481}|ChessBoard.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E4F2525-2CC7-4F89-B9AA-77F785E14481}|ChessBoard.csproj|c:\\mihail krustev 12a\\chessboard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8E4F2525-2CC7-4F89-B9AA-77F785E14481}|ChessBoard.csproj|D:\\ChessBoard\\ChessBoard\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8E4F2525-2CC7-4F89-B9AA-77F785E14481}|ChessBoard.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,11 +24,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Mihail Krustev 12a\\ChessBoard\\Form1.cs",
+              "DocumentMoniker": "D:\\ChessBoard\\ChessBoard\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Mihail Krustev 12a\\ChessBoard\\Form1.cs*",
-              "RelativeToolTip": "Form1.cs*",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBoAAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\ChessBoard\\ChessBoard\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwEsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T08:28:55.353Z",
               "EditorCaption": ""
@@ -37,10 +37,10 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Mihail Krustev 12a\\ChessBoard\\Form1.cs",
+              "DocumentMoniker": "D:\\ChessBoard\\ChessBoard\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Mihail Krustev 12a\\ChessBoard\\Form1.cs [Design]*",
-              "RelativeToolTip": "Form1.cs [Design]*",
+              "ToolTip": "D:\\ChessBoard\\ChessBoard\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T08:10:49.445Z",
               "EditorCaption": " [Design]"
